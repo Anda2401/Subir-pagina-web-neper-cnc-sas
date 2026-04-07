@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WEB NEPER CNC</title>
+
+<link rel="icon" href="neper-logo-sin-nombre.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="boton1.css">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:white;
+font-family:Arial, sans-serif;
+}
+
+.titulo-container{
+background-image:url('neper-logo.png');
+background-size:contain;
+background-position:center;
+background-repeat:no-repeat;
+position:relative;
+text-align:center;
+padding:90px 20px;
+color:#4E4A7F;
+min-height:200px;
+}
+
+.titulo-container::before{
+content:"";
+position:absolute;
+top:0;left:0;right:0;bottom:0;
+background-color:rgba(0,0,0,0.4);
+z-index:0;
+}
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+padding:20px;
+background:white;
+}
+
+.menu a{
+text-decoration:none;
+}
+
+.my-button{
+background-color:#4E4A7F;
+border:none;
+color:white;
+padding:12px 24px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:background-color 0.3s;
+}
+
+.my-button:hover{
+background:#292647;
+}
+
+.contenedor{
+display:flex;
+justify-content:center;
+padding:20px;
+}
+
+.columna{
+display:flex;
+flex-direction:column;
+gap:20px;
+max-width:1000px;
+width:100%;
+padding:20px;
+border:1px solid #4E4A7F;
+border-radius:10px;
+background:white;
+}
+
+.fila{
+display:flex;
+align-items:center;
+gap:20px;
+padding:15px;
+border:1px solid #4E4A7F;
+border-radius:10px;
+}
+
+.logo{
+width:100%;
+max-width:400px;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.galeria img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+cursor:pointer;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.lightbox{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+justify-content:center;
+align-items:center;
+z-index:1000;
+}
+
+.lightbox:target{
+display:flex;
+}
+
+.lightbox img,
+.lightbox video{
+max-width:90%;
+max-height:80%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:40px;
+font-size:40px;
+color:white;
+text-decoration:none;
+}
+
+.flecha{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+font-size:50px;
+color:white;
+padding:15px;
+text-decoration:none;
+}
+
+.izquierda{
+left:30px;
+}
+
+.derecha{
+right:30px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#4E4A7F;
+color:white;
+margin-top:40px;
+}
+
+.botones-contacto{
+display:flex;
+gap:15px;
+margin-top:10px;
+}
+
+h2{
+text-align:center;
+}
+
+p{
+text-align: justify;
+}
+
+.contenedor{
+    max-width: 1400px;
+    margin: auto;
+}
+
+header{
+    background-color: rgb(245, 245, 245);
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="titulo-container"></div>
+
+<div class="contenedor">
+<div class="columna">
+
+<h2>Quienes somos?</h2>
+
+<p style="text-align: justify;">Somos una empresa especializada en procesos de manufactura avanzada mediante tecnología CNC, abarcando mecanizado de alta precisión, electroerosión y rectificado. Adicionalmente, ofrecemos el servicio de inyección de plastico para la fabricación de piezas mediante moldeo por inyección, así como el diseño y fabricación de moldes para este proceso.
+También realizamos reparación, ajuste y fabricación de repuestos industriales y componentes de mantenimiento para distintos tipos de maquinaria, garantizando funcionalidad, precisión y continuidad operativa.
+Nos enfocamos en la optimización de procesos productivos, el cumplimiento de tolerancias exigentes y altos estándares de calidad industrial.
+</p>
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<a href="#img1"><img src="Imagen 1.jpeg"></a>
+<a href="#img2"><img src="Imagen 2.jpeg"></a>
+<a href="#img3"><img src="Imagen 3.jpeg"></a>
+<a href="#img4"><img src="Imagen 4.jpeg"></a>
+<a href="#img5"><img src="Imagen 5.jpeg"></a>
+<a href="#img6"><img src="Imagen 6.jpeg"></a>
+<a href="#img7"><img src="Imagen 7.jpeg"></a>
+<a href="#img8"><img src="Imagen 8.jpeg"></a>
+<a href="#img9"><img src="Imagen 9.jpeg"></a>
+<a href="#img10"><img src="Imagen 10.jpeg"></a>
+<a href="#img11"><img src="Imagen 11.jpeg"></a>
+<a href="#img12"><img src="Imagen 12.jpeg"></a>
+<a href="#img13"><img src="Imagen 13.jpeg"></a>
+<a href="#img14"><img src="Imagen 14.jpeg"></a>
+<a href="#img15"><img src="Imagen 15.jpeg"></a>
+<a href="#img16"><img src="Imagen 16.jpeg"></a>
+<a href="#img17"><img src="Imagen 17.jpeg"></a>
+<a href="#img18"><img src="Imagen 18.jpeg"></a>
+<a href="#img19"><img src="Imagen 19.jpeg"></a>
+
+</div>
+
+<h2>Videos</h2>
+
+<div class="galeria">
+
+<a href="#video1"><img src="neper-logo-sin-nombre.png" alt="Video 1"></a>
+<a href="#video2"><img src="neper-logo-sin-nombre.png" alt="Video 2"></a>
+<a href="#video3"><img src="neper-logo-sin-nombre.png" alt="Video 3"></a>
+<a href="#video4"><img src="neper-logo-sin-nombre.png" alt="Video 4"></a>
+<a href="#video5"><img src="neper-logo-sin-nombre.png" alt="Video 5"></a>
+
+</div>
+
+<h2 style="text-align:center;">Contactanos</h2>
+
+<div class="botones-contacto">
+
+<a href="https://wa.me/573203029412?text=" target="_blank">
+<button class="my-button">Contactar por WhatsApp</button>
+</a>
+
+<a href="mailto:nepercncsas@hotmail.com">
+<button class="my-button">Contactar por Correo</button>
+</a>
+
+<a href="https://waze.com/ul?ll=4.6277593,-74.12005663&navigate=yes" target="_blank">
+<button class="my-button">Ubicanos</button>
+</a>
+
+</div>
+</div>
+</div>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="img1"><a href="#" class="close">&times;</a><img src="Imagen 1.jpeg"></div>
+<div class="lightbox" id="img2"><a href="#" class="close">&times;</a><img src="Imagen 2.jpeg"></div>
+<div class="lightbox" id="img3"><a href="#" class="close">&times;</a><img src="Imagen 3.jpeg"></div>
+<div class="lightbox" id="img4"><a href="#" class="close">&times;</a><img src="Imagen 4.jpeg"></div>
+<div class="lightbox" id="img5"><a href="#" class="close">&times;</a><img src="Imagen 5.jpeg"></div>
+<div class="lightbox" id="img6"><a href="#" class="close">&times;</a><img src="Imagen 6.jpeg"></div>
+<div class="lightbox" id="img7"><a href="#" class="close">&times;</a><img src="Imagen 7.jpeg"></div>
+<div class="lightbox" id="img8"><a href="#" class="close">&times;</a><img src="Imagen 8.jpeg"></div>
+<div class="lightbox" id="img9"><a href="#" class="close">&times;</a><img src="Imagen 9.jpeg"></div>
+<div class="lightbox" id="img10"><a href="#" class="close">&times;</a><img src="Imagen 10.jpeg"></div>
+<div class="lightbox" id="img11"><a href="#" class="close">&times;</a><img src="Imagen 11.jpeg"></div>
+<div class="lightbox" id="img12"><a href="#" class="close">&times;</a><img src="Imagen 12.jpeg"></div>
+<div class="lightbox" id="img13"><a href="#" class="close">&times;</a><img src="Imagen 13.jpeg"></div>
+<div class="lightbox" id="img14"><a href="#" class="close">&times;</a><img src="Imagen 14.jpeg"></div>
+<div class="lightbox" id="img15"><a href="#" class="close">&times;</a><img src="Imagen 15.jpeg"></div>
+<div class="lightbox" id="img16"><a href="#" class="close">&times;</a><img src="Imagen 16.jpeg"></div>
+<div class="lightbox" id="img17"><a href="#" class="close">&times;</a><img src="Imagen 17.jpeg"></div>
+<div class="lightbox" id="img18"><a href="#" class="close">&times;</a><img src="Imagen 18.jpeg"></div>
+<div class="lightbox" id="img19"><a href="#" class="close">&times;</a><img src="Imagen 19.jpeg"></div>
+
+<div class="lightbox" id="video1">
+<a href="#" class="close">&times;</a>
+<video controls autoplay muted width="800">
+<source src="Video 1.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="lightbox" id="video2">
+<a href="#" class="close">&times;</a>
+<video controls autoplay muted width="800">
+<source src="Video 2.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="lightbox" id="video3">
+<a href="#" class="close">&times;</a>
+<video controls autoplay muted width="800">
+<source src="Video 3.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="lightbox" id="video4">
+<a href="#" class="close">&times;</a>
+<video controls autoplay muted width="800">
+<source src="Video 4.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="lightbox" id="video5">
+<a href="#" class="close">&times;</a>
+<video controls autoplay muted width="800">
+<source src="Video 5.mp4" type="video/mp4">
+</video>
+</div>
+
+<footer>
+<p style="text-align:center;">&copy; NEPER CNC SAS 2026</p>
+</footer>
+
+<script>
+
+const elementos=["img1","img2","img4","img5","img6","img7","img8","img9","img10","img11","img12","img13","img14","img15","img16","img17","img18","img19","video1","video2","video3","video4","video5"];
+
+elementos.forEach((id,index)=>{
+
+const lightbox=document.getElementById(id);
+
+const prev=elementos[(index-1+elementos.length)%elementos.length];
+const next=elementos[(index+1)%elementos.length];
+
+const izquierda=document.createElement("a");
+izquierda.href="#"+prev;
+izquierda.className="flecha izquierda";
+izquierda.innerHTML="&#10094;";
+
+const derecha=document.createElement("a");
+derecha.href="#"+next;
+derecha.className="flecha derecha";
+derecha.innerHTML="&#10095;";
+
+lightbox.appendChild(izquierda);
+lightbox.appendChild(derecha);
+
+});
+
+</script>
+</body>
+</html>
